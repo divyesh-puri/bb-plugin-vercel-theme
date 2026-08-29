@@ -68,9 +68,9 @@
   --warning: #f5a623;
   --warning-text: #996800;
   --attention: #f5a623;
-  --success: #258a45;
-  --success-foreground: #258a45;
-  --diff-added: #258a45;
+  --success: #1a7f37;
+  --success-foreground: #1a7f37;
+  --diff-added: #1a7f37;
   --diff-removed: #cc0000;
   --pr-merged: #8e4ec6;
   --surface-destructive: #ee00000d;
@@ -130,21 +130,21 @@
   --ansi-bg-fg-15: #000000;
 
   /* Pierre diff and file-tree bridges */
-  --diffs-addition-color-override: #258a45;
+  --diffs-addition-color-override: #1a7f37;
   --diffs-deletion-color-override: #cc0000;
   --diffs-modified-color-override: #996800;
   --diffs-bg-context-override: #ffffff;
   --diffs-bg-context-gutter-override: #fafafa;
   --diffs-bg-buffer-override: #fafafa;
   --diffs-bg-separator-override: #fafafa;
-  --diffs-bg-addition-override: #258a4514;
-  --diffs-bg-addition-emphasis-override: #258a4529;
+  --diffs-bg-addition-override: #1a7f3714;
+  --diffs-bg-addition-emphasis-override: #1a7f3729;
   --diffs-bg-deletion-override: #cc000014;
   --diffs-bg-deletion-emphasis-override: #cc000029;
   --diffs-bg-hover-override: #1717170a;
   --diffs-bg-selection-override: #006fee24;
-  --trees-status-added-override: #258a45;
-  --trees-status-untracked-override: #258a45;
+  --trees-status-added-override: #1a7f37;
+  --trees-status-untracked-override: #1a7f37;
   --trees-status-renamed-override: #006fee;
   --trees-status-modified-override: #996800;
   --trees-status-deleted-override: #cc0000;

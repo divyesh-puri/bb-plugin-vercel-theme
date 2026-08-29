@@ -55,7 +55,7 @@
     },
     {
       "scope": ["markup.inserted", "meta.diff.header.to-file"],
-      "settings": { "foreground": "#258a45" }
+      "settings": { "foreground": "#1a7f37" }
     },
     {
       "scope": ["markup.deleted", "meta.diff.header.from-file"],

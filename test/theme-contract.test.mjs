@@ -118,9 +118,13 @@ test("code themes are valid, matching, and AA-readable", async () => {
     assert.equal(theme.colors["editor.background"], background);
     assert.ok(theme.tokenColors.length >= 10);
     assert.equal(theme.tokenColors[0].settings.foreground, comment);
-    assert.ok(
-      contrastRatio(comment, background) >= 4.5,
-      `${type} comments must meet WCAG AA contrast`
-    );
+    for (const token of theme.tokenColors) {
+      const foreground = token.settings.foreground;
+      if (foreground === undefined) continue;
+      assert.ok(
+        contrastRatio(foreground.slice(0, 7), background) >= 4.5,
+        `${type} token ${foreground} must meet WCAG AA contrast`
+      );
+    }
   }
 });
